@@ -309,7 +309,7 @@ function parseBibleRef(t) {
   t = t.trim().replace(/[“”"]/g, "").replace(/Jó/g, "job").replace(/jó/g, "job");
   t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   let pars = null;
-  const m = /^([1-3])?\s*([a-z]+)\.?\s*(?=\d|$)/.exec(t);
+  const m = /^([1-3])?\s*([a-z]+)\.?\s*(?=\d|$|prol)/.exec(t);
   if (m) {
     pars = VULG_ALIAS[(m[1] || "") + m[2]];
     if (!pars) return null;
