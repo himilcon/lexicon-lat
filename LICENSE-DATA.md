@@ -80,6 +80,39 @@ Lista de cerca de 150 termos escolásticos ausentes do Lewis & Short ou do Morph
 sensitivus, totaliter, causo…), com flexão gerada por regras e glosa em português **gerada por IA**
 (Claude, da Anthropic), outubro de 2026. Distribuída sob CC BY-SA 4.0, como a camada em português.
 
+## Nova Vulgata — `docs/textos/vulgata-*.json` (texto)
+
+*Nova Vulgata Bibliorum Sacrorum editio*, editio typica altera (Cidade do Vaticano: Libreria Editrice
+Vaticana, 1986), promulgada pela constituição apostólica *Scripturarum thesaurus* (João Paulo II,
+25/04/1979). Texto tal como publicado pela Santa Sé em
+[vatican.va](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_index_lt.html),
+obtido do projeto [zcla/doccat](https://github.com/zcla/doccat) (pasta `html/biblia/vatican_lt`, páginas
+baixadas do vatican.va em 30/07/2023 e divididas em versículos; versão do repositório de 08/09/2025). O
+prólogo do Eclesiástico, que o DocCat omite, foi tomado das mesmas páginas do vatican.va guardadas no
+repositório (`powershell/biblia/vatican.va/lt/02fixdownload.json`).
+
+Conferência: em dezembro de 2026 comparamos, palavra por palavra, 370 capítulos de 10 livros (Gênesis,
+Juízes, Ester, Salmos, Eclesiástico, Abdias, Mateus, João, Romanos, Apocalipse) com as páginas atuais do
+vatican.va: 360 são idênticos; nos outros 10 as diferenças são só as letras de versículos (Ester 1a, 1b…),
+as notas de numeração “(Vg 9, 22-39)” e “A/B” dos Salmos 10, 114 e 115, e o cabeçalho de Abdias.
+
+**Ponto a resolver — direitos:** o texto da Nova Vulgata é publicado sob *© Libreria Editrice Vaticana*
+(o aviso aparece nas páginas do vatican.va), e nem o vatican.va nem o DocCat concedem licença de
+reprodução. Ao contrário dos outros textos deste site, este **não** é de domínio público nem tem
+licença livre. Antes de qualquer uso comercial — e, a rigor, mesmo para a publicação gratuita atual —
+convém pedir autorização à Libreria Editrice Vaticana (Dicastério para a Comunicação). Se a autorização
+não vier, a alternativa é trocar pelo texto da Vulgata Clementina (1592), que está em domínio público.
+
+Modificações: divisão em arquivos por livro, títulos dos cinco livros do Saltério como subtítulos, divisão
+em palavras e ligação a lemas e verbetes.
+
+## Análises inferidas e nomes próprios
+
+Formas que não estão nas análises do Morpheus recebem, quando possível, uma análise **inferida** a partir
+de outras formas do mesmo paradigma presentes nas análises (`scripts/paradigma.py`); o leitor as marca
+como inferidas. Na Nova Vulgata, palavras com maiúscula que nada analisa são mostradas como “provável
+nome próprio” (em geral nomes hebraicos indeclináveis).
+
 ## Morfologia — análises nos textos e `docs/data/formas.json`
 
 Análises geradas pelo [Morpheus](https://github.com/perseids-tools/morpheus) (Perseus Digital Library;

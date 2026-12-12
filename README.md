@@ -20,7 +20,8 @@ Site: https://himilcon.github.io/lexicon-lat/
 - Verbete completo do Lewis & Short, com acepções em níveis, citações e referências.
 - Botões **ver no Gaffiot** (gaffiot.fr) e **Logeion**.
 - Favoritos, histórico, navegação alfabética, tema claro/escuro, links diretos (`…/#/v/2280` = *amo*).
-- **Textos** (`#/textos`): César, *De Bello Gallico*; Cícero, *Catilinárias*; Virgílio, *Eneida*;
+- **Textos** (`#/textos`): a Bíblia na *Nova Vulgata* (edição típica de 1986, 73 livros, 613 mil palavras,
+  `#/obra/nova-vulgata`; referências como `Gn 1,1`, `Io 3,16` ou `Jo 3,16`, `Sl 23`); César, *De Bello Gallico*; Cícero, *Catilinárias*; Virgílio, *Eneida*;
   Tomás de Aquino, *Suma Teológica* (I, I-II, II-II, III; 1,6 milhão de palavras, em 57 arquivos por
   tratado, página própria em `#/obra/tomas-suma`; referências como `I q. 2 a. 3` ou `I-II 90.4`),
   *Suma contra os Gentios* (4 livros, 325 mil palavras, 10 arquivos, `#/obra/tomas-scg`; referências
@@ -45,6 +46,8 @@ scripts/build_text.py     ← TEI dos textos + morfologia → docs/textos/, docs
 scripts/build_pt.py       ← traducao/lotes/pt-*.tsv → docs/data/pt.json
 scripts/summa.py, tomas_outros.py  ← Suma Teológica; Suma contra os Gentios e De ente et essentia
 scripts/latim_medieval.py, escolastico.py  ← regras e léxico (com glosas PT) para o latim escolástico
+scripts/vulgata.py        ← Nova Vulgata (texto do vatican.va via DocCat)
+scripts/paradigma.py      ← análise inferida pelo paradigma para formas ausentes do Morpheus
 traducao/                 ← glosas inglesas e lotes de tradução
 ```
 
@@ -75,7 +78,9 @@ git -C /tmp/latlit sparse-checkout set data/phi0448/phi001 data/phi0474/phi013 d
 git clone --depth 1 --filter=blob:none --sparse https://github.com/Geremia/AquinasOperaOmnia /tmp/aq
 git -C /tmp/aq sparse-checkout set --no-cone /summa/ "/ContraGentiles*.htm" "/DeEnte&Essentia.htm"
 git clone --filter=blob:none https://github.com/AnthropologieBiblique/SummaTheologiae /tmp/stmd   # questões que faltam no AquinasOperaOmnia
-python3 scripts/build_text.py /tmp/latlit/data docs /tmp/aq/summa /tmp/stmd
+git clone --depth 1 --filter=blob:none --sparse https://github.com/zcla/doccat /tmp/doccat   # Nova Vulgata (vatican.va)
+git -C /tmp/doccat sparse-checkout set html/biblia/vatican_lt powershell/biblia/vatican.va
+python3 scripts/build_text.py /tmp/latlit/data docs /tmp/aq/summa /tmp/stmd /tmp/doccat/html/biblia/vatican_lt
 
 # Camada em português
 python3 scripts/build_pt.py
@@ -103,5 +108,6 @@ traduza o próximo lote no mesmo formato e rode `scripts/build_pt.py`.
 
 ## Licenças
 
-Código: MIT. Dados: CC BY-SA 4.0 (Perseus) e obras derivadas sob a mesma licença; ver `LICENSE-DATA.md`,
+Código: MIT. Dados: CC BY-SA 4.0 (Perseus) e obras derivadas sob a mesma licença, exceto o texto da Nova Vulgata
+(© Libreria Editrice Vaticana, uso a autorizar); ver `LICENSE-DATA.md`,
 que também registra um ponto a verificar sobre os dados de morfologia antes de qualquer uso comercial.

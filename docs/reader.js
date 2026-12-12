@@ -36,6 +36,8 @@ function morphPT(m) {
   if (m.startsWith("compound")) return "parte de palavra composta" + (m.includes(":") ? " (" + m.split(":")[1] + ")" : "");
   if (m === "lsonly") return "forma de dicionário (sem análise morfológica do Morpheus)";
   if (m === "guess") return "forma não reconhecida pelo Morpheus; lema provável";
+  if (m === "nomprop") return "provável nome próprio (sem análise; em geral, nome hebraico indeclinável)";
+  if (/ infer$/.test(m)) return morphPT(m.replace(/ infer$/, "")) + " (análise inferida pelo paradigma; a forma não está nas análises do Morpheus)";
   const ind = /^indeclform \(([^)]+)\)/.exec(m);
   if (ind) return INDECL[ind[1]] || "invariável";
   const t = m.split(/\s+/);
@@ -195,7 +197,30 @@ async function viewObra(id) {
   const parts = idx.textos.filter(t => t.obra === id);
   const ex = o.refExemplos || ["I q. 2 a. 3", "I-II 90.4"];
   let html = "", lastPars = null;
-  for (const t of parts) {
+  if (o.agrupar === "secao") {
+    // Bíblia: um item por livro, agrupados por Testamento e por gênero
+    let lastSec = null, lastCat = null;
+    for (const t of parts) {
+      if (t.secao !== lastSec) {
+        if (lastCat !== null) html += "</ul>";
+        html += `<h3 class="obra-sec" lang="la">${esc(t.secao)}</h3>`;
+        lastSec = t.secao; lastCat = null;
+      }
+      const cat = t.tratado.replace(/ \(\d+\/\d+\)$/, "");
+      if (cat !== lastCat) {
+        if (lastCat !== null) html += "</ul>";
+        html += `<h4 class="obra-pars">${esc(cat)}</h4><ul class="obra-list">`;
+        lastCat = cat;
+      }
+      const pos = store.get("lt.read." + t.id, null);
+      const rng = t.qmin === t.qmax ? "c. 1" : `${t.pars === "Ps" ? "Ps." : "cc."} ${t.qmin === 0 ? "prol., 1" : t.qmin}–${t.qmax}`;
+      html += `<li><a href="#/t/${t.id}"><span class="oq">${esc(t.pars)}</span><span class="ot">${esc(t.parsPt)} · <span lang="la">${esc(t.parsLa)}</span></span>
+        <span class="om">${rng} · ${t.palavras.toLocaleString("pt-BR")} palavras${pos ? ` · parou em ${esc(pos)}` : ""}</span></a></li>`;
+    }
+    if (lastCat !== null) html += "</ul>";
+    lastPars = null;
+  }
+  for (const t of o.agrupar === "secao" ? [] : parts) {
     if (t.pars !== lastPars) {
       if (lastPars !== null) html += "</ul>";
       html += `<h3 class="obra-pars"><span lang="la">${esc(t.parsLa)}</span> · ${esc(t.parsPt)} (${esc(t.pars)})</h3><ul class="obra-list">`;
@@ -254,10 +279,53 @@ function parseScgRef(t) {
   return { pars, q: /^\d/.test(c[1]) ? +c[1] : 0, a: null };
 }
 
-function obraRef(t, obra) { return obra === SCG ? parseScgRef(t) : parseSummaRef(t); }
+/* Nova Vulgata: "Gn 1,1", "Io 3,16", "Jo 3:16", "Sl 23", "1 Cor 13", "3,16" (no livro atual) → {pars, q, a} */
+const VULG = "nova-vulgata";
+const VULG_SIGLAS = {
+  "Gn": "gn gen genesis", "Ex": "ex exod exodo exodus", "Lv": "lv lev levitico leviticus", "Nm": "nm num numeros numeri",
+  "Dt": "dt deut deuteronomio deuteronomium", "Ios": "ios js jos josue iosue", "Idc": "idc jz jui juizes iudicum",
+  "Rt": "rt rute ruth", "1 Sm": "1sm 1sam 1samuel", "2 Sm": "2sm 2sam 2samuel", "1 Rg": "1rg 1rs 1reis 1regum",
+  "2 Rg": "2rg 2rs 2reis 2regum", "1 Par": "1par 1cr 1cro 1cronicas 1paralipomenon", "2 Par": "2par 2cr 2cro 2cronicas 2paralipomenon",
+  "Esd": "esd esdras esdrae", "Ne": "ne neh neemias nehemias", "Tb": "tb tob tobias", "Idt": "idt jt jdt judite iudith",
+  "Est": "est ester esther", "1 Mac": "1mac 1mc 1macabeus 1mach", "2 Mac": "2mac 2mc 2macabeus 2mach",
+  "Iob": "iob job", "Ps": "ps sl salmo salmos psalmus psalmi psalm", "Prv": "prv pr prov proverbios",
+  "Eccle": "eccle ecl ecle eclesiastes ecclesiastes qo coelet", "Ct": "ct cant cantico canticos canticum",
+  "Sap": "sap sb sab sabedoria sapientia", "Sir": "sir eclo eccli eclesiastico siracida ecclesiasticus",
+  "Is": "is isa isaias", "Ier": "ier jr jer jeremias ieremias", "Lam": "lam lm lamentacoes lamentationes",
+  "Bar": "bar br baruc baruch", "Ez": "ez ezeq ezequiel ezech", "Dn": "dn dan daniel", "Os": "os oseias osee",
+  "Ioel": "ioel jl joel", "Am": "am amos", "Abd": "abd ab abdias", "Ion": "ion jn jonas", "Mi": "mi mq miq miqueias mich",
+  "Na": "na naum nahum", "Hab": "hab habacuc", "So": "so sf sof sofonias", "Agg": "agg ag ageu", "Zac": "zac zc zacarias",
+  "Mal": "mal ml malaquias", "Mt": "mt mat matth mateus", "Mc": "mc mar marc marcos", "Lc": "lc luc lucas",
+  "Io": "io jo joao ioan joan", "Act": "act at atos", "Rom": "rom rm romanos", "1 Cor": "1cor 1co 1corintios",
+  "2 Cor": "2cor 2co 2corintios", "Gal": "gal gl galatas", "Eph": "eph ef efesios ephes", "Phil": "phil fl fil filipenses philipp",
+  "Col": "col cl colossenses", "1 Thes": "1thes 1ts 1tes 1thess 1tessalonicenses", "2 Thes": "2thes 2ts 2tes 2thess 2tessalonicenses",
+  "1 Tim": "1tim 1tm 1timoteo", "2 Tim": "2tim 2tm 2timoteo", "Tit": "tit tt tito", "Phlm": "phlm fm flm filemon philem",
+  "Hebr": "hebr hb heb hebreus", "Iac": "iac tg tiago jac", "1 Pt": "1pt 1pd 1pe 1pedro 1petr", "2 Pt": "2pt 2pd 2pe 2pedro 2petr",
+  "1 Io": "1io 1jo 1joao", "2 Io": "2io 2jo 2joao", "3 Io": "3io 3jo 3joao", "Iud": "iud jd judas", "Ap": "ap apoc apc apocalipse",
+};
+const VULG_ALIAS = {};
+for (const [sig, al] of Object.entries(VULG_SIGLAS)) for (const a of al.split(" ")) VULG_ALIAS[a] = sig;
+function parseBibleRef(t) {
+  t = t.trim().replace(/[“”"]/g, "").replace(/Jó/g, "job").replace(/jó/g, "job");
+  t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  let pars = null;
+  const m = /^([1-3])?\s*([a-z]+)\.?\s*(?=\d|$)/.exec(t);
+  if (m) {
+    pars = VULG_ALIAS[(m[1] || "") + m[2]];
+    if (!pars) return null;
+    t = t.slice(m[0].length);
+  }
+  const c = /^(\d+|prol(?:ogus)?)(?:\s*[,:.]\s*(\d+[a-z]?))?/.exec(t.trim());
+  if (!c) return pars ? { pars, q: pars === "Sir" ? 0 : 1, a: null } : null;
+  return { pars, q: /^\d/.test(c[1]) ? +c[1] : 0, a: c[2] || null };
+}
+
+function obraRef(t, obra) { return obra === SCG ? parseScgRef(t) : obra === VULG ? parseBibleRef(t) : parseSummaRef(t); }
 
 function obraRefStr(obra, pars, r) {
-  return obra === SCG ? `${ARAB[pars]}.${r.q === 0 ? "prol" : r.q}` : `${r.q}${r.a ? "." + r.a : ""}`;
+  if (obra === SCG) return `${ARAB[pars]}.${r.q === 0 ? "prol" : r.q}`;
+  if (obra === VULG) return `${r.q === 0 ? "prol" : r.q}${r.a ? "." + r.a : ""}`;
+  return `${r.q}${r.a ? "." + r.a : ""}`;
 }
 
 function obraTarget(text, parts, curPars, obra) {

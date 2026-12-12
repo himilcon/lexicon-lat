@@ -26,8 +26,11 @@ import summa  # noqa: E402
 summa.MD_SRC = sys.argv[4] if len(sys.argv) > 4 else None
 import tomas_outros as TO  # noqa: E402
 import escolastico as ESC  # noqa: E402
+import vulgata as VG  # noqa: E402
+import paradigma as PG  # noqa: E402
+VULGATA = sys.argv[5] if len(sys.argv) > 5 else None
 ESC_FORMAS, ESC_INFO = ESC.gerar()
-STATE = {"esc": False}   # léxico e derivações escolásticas só nos textos de Tomás
+STATE = {"esc": False, "vulg": False}   # léxico e derivações escolásticas só nos textos de Tomás
 import latim_medieval as LM  # noqa: E402
 MORPH = pickle.load(open(os.path.join(HERE, "morph.pkl"), "rb"))
 LSKEYS = json.load(open(os.path.join(HERE, "ls_keys.json"), encoding="utf-8"))   # id -> [chave, chave normalizada]
@@ -166,6 +169,12 @@ def roman(s):
 def analyze(form, nxt=""):
     """[(lema, id, análise)] — com tentativa de separar -que, -ne, -ve; nxt = texto logo depois da palavra"""
     out = [(l, resolve(l, i), m) for l, i, m in _analyze(form, nxt)]
+    # Vulgata: palavra com maiúscula que nada analisa é, quase sempre, nome próprio hebraico indeclinável
+    if STATE["vulg"] and form[:1].isupper() and len(form) > 1:
+        if not out:
+            return [(form, None, "nomprop")]
+        if all(m.endswith(" infer") for _, _, m in out):
+            out.append((form, None, "nomprop"))
     # partículas compostas com verbete próprio no L&S (itaque, namque), que o Morpheus decompõe
     k = form.lower()
     if out and BY_KEY.get(k) and len(BY_KEY[k]) == 1 and BY_KEY[k][0] not in {i for _, i, _ in out}:
@@ -304,6 +313,10 @@ def _medieval(form):
     an = _escolastico(low)
     if an:
         return an
+    for c in cands:
+        an = PG.inferir(c, MORPH)
+        if an:
+            return list(an)
     if len(form) >= 5:
         for c in cands:
             for g in LM.flexao_candidatas(c):
@@ -490,13 +503,26 @@ OBRAS = [{
                  "revelação dá a conhecer (IV). Argumentação contínua, por capítulos, e não em questões disputadas.",
     "unidade": ["c.", "cc."], "divisao": "por livros", "refExemplos": ["I, 13", "3.65", "IV 11"],
     "notaFinal": "Alguns capítulos não têm título latino na fonte digital (I 37, 52; II 5, 14, 29, 81 e outros); o texto está completo.",
+}, {
+    "id": VG.OBRA, "autor": "Bíblia", "autorLa": "Biblia Sacra",
+    "titulo": "Nova Vulgata", "tituloLa": "Nova Vulgata", "edicaoCurta": "editio typica altera, 1986",
+    "descricao": "Bibliorum Sacrorum nova vulgata editio: a revisão da Vulgata de São Jerônimo segundo os textos originais, "
+                 "pedida pelo Concílio Vaticano II, promulgada por João Paulo II (constituição apostólica Scripturarum thesaurus, "
+                 "25 de abril de 1979) e publicada em segunda edição típica em 1986. É a edição latina oficial da Igreja "
+                 "Católica, usada nos livros litúrgicos. Texto completo dos 73 livros, como publicado em vatican.va.",
+    "unidade": ["c.", "cc."], "divisao": "por livros", "refExemplos": ["Gn 1,1", "Io 1,14", "Ps 23", "Rom 8,28"],
+    "agrupar": "secao",
+    "notaFinal": "Os livros seguem a ordem da página da Nova Vulgata em vatican.va. Siglas da Nova Vulgata (Io, Ps, Idc, 1 Rg…) "
+                 "ou abreviaturas em português (Jo, Sl, Jz, 1Rs…) funcionam nas referências.",
 }]
 
 
 def build(work):
-    if work["tipo"] in ("summa", "scg", "deente"):
+    if work["tipo"] in ("summa", "scg", "deente", "vulgata"):
         doc = Doc()
-        if work["tipo"] == "summa":
+        if work["tipo"] == "vulgata":
+            VG.build_vulgata(work, doc)
+        elif work["tipo"] == "summa":
             summa.build_summa(work, doc)
         elif work["tipo"] == "scg":
             TO.build_scg(work, doc)
@@ -515,7 +541,7 @@ def build(work):
 
 def main():
     aq = os.path.dirname(os.path.normpath(SUMMA)) if SUMMA else None
-    works = WORKS + (summa.works(SUMMA) + TO.works(aq) + [TO.DEENTE] if SUMMA else [])
+    works = WORKS + (summa.works(SUMMA) + TO.works(aq) + [TO.DEENTE] if SUMMA else []) + (VG.works(VULGATA) if VULGATA else [])
     docs = [(w, build(w)) for w in works]
 
     # frequência dos lemas no conjunto dos textos, estimada por EM: cada palavra ambígua divide sua
@@ -529,7 +555,8 @@ def main():
     occ = []
     for wk_, d in docs:
         grp = wk_.get("grupo", "classicos")
-        STATE["esc"] = grp == "tomas-suma"
+        STATE["esc"] = grp in ("tomas-suma", "vulgata")
+        STATE["vulg"] = grp == "vulgata"
         for b in d.blocks:
             x = b.get("x", [])
             for j, it in enumerate(x):
@@ -572,7 +599,8 @@ def main():
     for wk, d in docs:
         grp = wk.get("grupo", "classicos")
         w = W[grp]
-        STATE["esc"] = grp == "tomas-suma"
+        STATE["esc"] = grp in ("tomas-suma", "vulgata")
+        STATE["vulg"] = grp == "vulgata"
         lemas, lem_ix = [], {}
         morfs, morf_ix = [], {}
 
@@ -581,7 +609,7 @@ def main():
                 morf_ix[m] = len(morfs)
                 morfs.append(m)
             return morf_ix[m]
-        words = total = miss = 0
+        words = total = miss = nprop = inf = 0
 
         def lem_index(lemma, lid):
             key = (lemma, lid)
@@ -603,13 +631,17 @@ def main():
                     total += 1
                     if not an:
                         miss += 1
+                    elif an[0][2] == "nomprop":
+                        nprop += 1
+                    elif all(m.endswith(" infer") for _, _, m in an):
+                        inf += 1
                     # agrupa por lema, ordena pela frequência
                     groups = collections.OrderedDict()
                     for lemma, lid, m in an:
                         groups.setdefault((lemma, lid), []).append(m)
                     # sem verbete no L&S (omnes, omne…): só fica se nenhum lema da palavra tiver verbete
                     if any(i for (l, i) in groups if not l.startswith("-")):
-                        groups = collections.OrderedDict((k, v) for k, v in groups.items() if k[1])
+                        groups = collections.OrderedDict((k, v) for k, v in groups.items() if k[1] or "nomprop" in v)
                     fn = norm(form)
 
                     def score(kv):
@@ -643,7 +675,7 @@ def main():
             "nome": "Perseus Digital Library (canonical-latinLit)",
             "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/" + wk["arquivo"],
             "licenca": "CC BY-SA 4.0"}
-        OBRA_KEYS = ("obra", "pars", "parsLa", "parsPt", "qmin", "qmax", "tratado", "livro", "rotPartes", "obraTitulo")
+        OBRA_KEYS = ("obra", "pars", "parsLa", "parsPt", "qmin", "qmax", "tratado", "livro", "rotPartes", "obraTitulo", "secao")
         meta |= {k: wk[k] for k in OBRA_KEYS if k in wk}
         meta["fonteAnotacao"] = {"nome": "Morpheus (Perseus Digital Library), via dados do Diogenes",
                                  "url": "https://github.com/perseids-tools/morpheus", "licenca": "ver LICENSE-DATA.md",
@@ -651,14 +683,16 @@ def main():
         nlem = len(lemas)
         sem = sum(1 for l in lemas if not l[1])
         out = {"id": wk["id"], "meta": meta, "lemas": lemas, "morfs": morfs, "blocos": d.blocks,
-               "estat": {"palavras": total, "sem_analise": miss, "lemas": nlem, "lemas_sem_verbete": sem}}
+               "estat": {"palavras": total, "sem_analise": miss, "nome_proprio_provavel": nprop, "inferidas": inf,
+                         "lemas": nlem, "lemas_sem_verbete": sem}}
         s = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
         with open(os.path.join(OUT, "textos", wk["id"] + ".json"), "w", encoding="utf-8") as f:
             f.write(s)
         ver = hashlib.sha1(s.encode()).hexdigest()[:10]
         meta_list.append({k: wk[k] for k in ("id", "autor", "autorLa", "titulo", "tituloLa", "descricao", "edicaoCurta")}
                          | {k: wk[k] for k in OBRA_KEYS if k in wk} | {"palavras": total, "versao": ver})
-        print(f"{wk['id']}: {total} palavras, {miss} sem análise ({miss / total:.1%}), {nlem} lemas, {sem} sem verbete")
+        print(f"{wk['id']}: {total} palavras, {miss} sem análise ({miss / total:.1%}), {nprop} nomes próprios prováveis, "
+              f"{inf} inferidas, {nlem} lemas, {sem} sem verbete")
     with open(os.path.join(OUT, "textos", "index.json"), "w", encoding="utf-8") as f:
         obras = []
         for o in OBRAS:

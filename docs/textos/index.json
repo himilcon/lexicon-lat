@@ -8,8 +8,8 @@
    "tituloLa": "Commentarii de Bello Gallico",
    "descricao": "Os comentários de César sobre as campanhas na Gália (58–51 a.C.): os helvécios e Ariovisto, os belgas, a Bretanha, a travessia do Reno e a grande revolta de Vercingetórix até Alésia. O livro VIII é de Aulo Hírcio.",
    "edicaoCurta": "Rice Holmes, 1914",
-   "palavras": 51298,
-   "versao": "59a41f6d58"
+   "palavras": 51301,
+   "versao": "bcc5aed4c8"
   },
   {
    "id": "cicero-catilinarias",
@@ -20,7 +20,7 @@
    "descricao": "Os quatro discursos de Cícero, cônsul em 63 a.C., contra a conjuração de Catilina: “Quo usque tandem abutere, Catilina, patientia nostra?”, a saída de Catilina de Roma, as provas contra os conjurados e o debate sobre a pena.",
    "edicaoCurta": "Clark, 1905",
    "palavras": 12559,
-   "versao": "d255f0cd78"
+   "versao": "d110106178"
   },
   {
    "id": "virgilio-eneida",
@@ -30,8 +30,8 @@
    "tituloLa": "Aeneis",
    "descricao": "A epopeia de Eneias, da queda de Troia à guerra no Lácio: a tempestade e Cartago, Dido, a descida aos infernos, a chegada à Itália e o duelo com Turno. “Arma virumque cano…”",
    "edicaoCurta": "Greenough, 1900",
-   "palavras": 63721,
-   "versao": "a27e72c9e6"
+   "palavras": 63723,
+   "versao": "7f3efab227"
   },
   {
    "id": "tomas-suma-i-q001",
@@ -49,7 +49,7 @@
    "qmax": 1,
    "tratado": "A doutrina sagrada",
    "palavras": 4549,
-   "versao": "c047a8f64f"
+   "versao": "15f5112a21"
   },
   {
    "id": "tomas-suma-i-q002",
@@ -67,7 +67,7 @@
    "qmax": 12,
    "tratado": "Deus: a essência divina (1/3)",
    "palavras": 33024,
-   "versao": "77522fa929"
+   "versao": "e5f20046a8"
   },
   {
    "id": "tomas-suma-i-q013",
@@ -85,7 +85,7 @@
    "qmax": 17,
    "tratado": "Deus: a essência divina (2/3)",
    "palavras": 26665,
-   "versao": "99ac24aa6d"
+   "versao": "eca94a0b1b"
   },
   {
    "id": "tomas-suma-i-q018",
@@ -103,7 +103,7 @@
    "qmax": 26,
    "tratado": "Deus: a essência divina (3/3)",
    "palavras": 29105,
-   "versao": "59c70feaf5"
+   "versao": "d256c7f448"
   },
   {
    "id": "tomas-suma-i-q027",
@@ -121,7 +121,7 @@
    "qmax": 36,
    "tratado": "A Santíssima Trindade (1/2)",
    "palavras": 27410,
-   "versao": "2bfb074d45"
+   "versao": "7e615d3305"
   },
   {
    "id": "tomas-suma-i-q037",
@@ -139,7 +139,7 @@
    "qmax": 43,
    "tratado": "A Santíssima Trindade (2/2)",
    "palavras": 24264,
-   "versao": "7e77e79e8d"
+   "versao": "85d01d6b36"
   },
   {
    "id": "tomas-suma-i-q044",
@@ -157,7 +157,7 @@
    "qmax": 49,
    "tratado": "A criação",
    "palavras": 18236,
-   "versao": "b35ac07378"
+   "versao": "fa9849a0dd"
   },
   {
    "id": "tomas-suma-i-q050",
@@ -175,7 +175,7 @@
    "qmax": 58,
    "tratado": "Os anjos (1/2)",
    "palavras": 21887,
-   "versao": "f2eab878e7"
+   "versao": "014e6d1878"
   },
   {
    "id": "tomas-suma-i-q059",
@@ -193,7 +193,7 @@
    "qmax": 64,
    "tratado": "Os anjos (2/2)",
    "palavras": 19624,
-   "versao": "47dcb04ba5"
+   "versao": "63a1cb1be9"
   },
   {
    "id": "tomas-suma-i-q065",
@@ -211,7 +211,7 @@
    "qmax": 74,
    "tratado": "A obra dos seis dias",
    "palavras": 21790,
-   "versao": "900fee3810"
+   "versao": "e63082af85"
   },
   {
    "id": "tomas-suma-i-q075",
@@ -229,7 +229,7 @@
    "qmax": 79,
    "tratado": "O homem (1/3)",
    "palavras": 29666,
-   "versao": "46c306915d"
+   "versao": "8d7b47b2ea"
   },
   {
    "id": "tomas-suma-i-q080",
@@ -247,7 +247,7 @@
    "qmax": 89,
    "tratado": "O homem (2/3)",
    "palavras": 31936,
-   "versao": "e543748b26"
+   "versao": "4cfea3220c"
   },
   {
    "id": "tomas-suma-i-q090",
@@ -265,7 +265,7 @@
    "qmax": 102,
    "tratado": "O homem (3/3)",
    "palavras": 27824,
-   "versao": "d0a82b5c14"
+   "versao": "5026395716"
   },
   {
    "id": "tomas-suma-i-q103",
@@ -283,7 +283,7 @@
    "qmax": 110,
    "tratado": "O governo das criaturas (1/2)",
    "palavras": 24185,
-   "versao": "7513088b8f"
+   "versao": "7428d56b94"
   },
   {
    "id": "tomas-suma-i-q111",
@@ -301,7 +301,7 @@
    "qmax": 119,
    "tratado": "O governo das criaturas (2/2)",
    "palavras": 23999,
-   "versao": "66fd089011"
+   "versao": "18a233719c"
   },
   {
    "id": "tomas-suma-i-ii-q001",
@@ -319,7 +319,7 @@
    "qmax": 5,
    "tratado": "O fim último e a bem-aventurança",
    "palavras": 21295,
-   "versao": "4c7ecc2f3b"
+   "versao": "bf8e0973bf"
   },
   {
    "id": "tomas-suma-i-ii-q006",
@@ -337,7 +337,7 @@
    "qmax": 14,
    "tratado": "Os atos humanos (1/2)",
    "palavras": 22334,
-   "versao": "e6fd11016e"
+   "versao": "dd5b4df3e6"
   },
   {
    "id": "tomas-suma-i-ii-q015",
@@ -355,7 +355,7 @@
    "qmax": 21,
    "tratado": "Os atos humanos (2/2)",
    "palavras": 23952,
-   "versao": "d8faa0d160"
+   "versao": "8384f0d2a8"
   },
   {
    "id": "tomas-suma-i-ii-q022",
@@ -373,7 +373,7 @@
    "qmax": 34,
    "tratado": "As paixões (1/2)",
    "palavras": 30510,
-   "versao": "aa1750cfb4"
+   "versao": "d35691d673"
   },
   {
    "id": "tomas-suma-i-ii-q035",
@@ -391,7 +391,7 @@
    "qmax": 48,
    "tratado": "As paixões (2/2)",
    "palavras": 31539,
-   "versao": "4ff66a532a"
+   "versao": "320ac00f96"
   },
   {
    "id": "tomas-suma-i-ii-q049",
@@ -409,7 +409,7 @@
    "qmax": 54,
    "tratado": "Os hábitos",
    "palavras": 15256,
-   "versao": "def781f5ed"
+   "versao": "ecc728680f"
   },
   {
    "id": "tomas-suma-i-ii-q055",
@@ -427,7 +427,7 @@
    "qmax": 63,
    "tratado": "As virtudes (1/2)",
    "palavras": 24325,
-   "versao": "bcc756d949"
+   "versao": "2fa02921b7"
   },
   {
    "id": "tomas-suma-i-ii-q064",
@@ -445,7 +445,7 @@
    "qmax": 70,
    "tratado": "As virtudes (2/2)",
    "palavras": 23827,
-   "versao": "442d8006df"
+   "versao": "823c387213"
   },
   {
    "id": "tomas-suma-i-ii-q071",
@@ -463,7 +463,7 @@
    "qmax": 78,
    "tratado": "Os vícios e os pecados (1/2)",
    "palavras": 31221,
-   "versao": "1ab1464567"
+   "versao": "00f6e24c29"
   },
   {
    "id": "tomas-suma-i-ii-q079",
@@ -481,7 +481,7 @@
    "qmax": 89,
    "tratado": "Os vícios e os pecados (2/2)",
    "palavras": 29004,
-   "versao": "78edd4f9a4"
+   "versao": "01ed9dd927"
   },
   {
    "id": "tomas-suma-i-ii-q090",
@@ -499,7 +499,7 @@
    "qmax": 101,
    "tratado": "A lei (1/2)",
    "palavras": 39123,
-   "versao": "921564b443"
+   "versao": "1d34a4e25c"
   },
   {
    "id": "tomas-suma-i-ii-q102",
@@ -517,7 +517,7 @@
    "qmax": 108,
    "tratado": "A lei (2/2)",
    "palavras": 40416,
-   "versao": "6823bcd402"
+   "versao": "28e3689d19"
   },
   {
    "id": "tomas-suma-i-ii-q109",
@@ -535,7 +535,7 @@
    "qmax": 114,
    "tratado": "A graça",
    "palavras": 26109,
-   "versao": "16c945663d"
+   "versao": "aa6d24e447"
   },
   {
    "id": "tomas-suma-ii-ii-q001",
@@ -553,7 +553,7 @@
    "qmax": 7,
    "tratado": "A fé (1/2)",
    "palavras": 22478,
-   "versao": "819ae66807"
+   "versao": "8537097bc6"
   },
   {
    "id": "tomas-suma-ii-ii-q008",
@@ -571,7 +571,7 @@
    "qmax": 16,
    "tratado": "A fé (2/2)",
    "palavras": 23111,
-   "versao": "fe1ff4c796"
+   "versao": "a9994f3188"
   },
   {
    "id": "tomas-suma-ii-ii-q017",
@@ -589,7 +589,7 @@
    "qmax": 22,
    "tratado": "A esperança",
    "palavras": 15922,
-   "versao": "7fee5b4782"
+   "versao": "cc2bb899ca"
   },
   {
    "id": "tomas-suma-ii-ii-q023",
@@ -607,7 +607,7 @@
    "qmax": 31,
    "tratado": "A caridade (1/2)",
    "palavras": 35181,
-   "versao": "b43a3e58c3"
+   "versao": "3131a32415"
   },
   {
    "id": "tomas-suma-ii-ii-q032",
@@ -625,7 +625,7 @@
    "qmax": 46,
    "tratado": "A caridade (2/2)",
    "palavras": 38803,
-   "versao": "f64b5daa03"
+   "versao": "e6d604cba7"
   },
   {
    "id": "tomas-suma-ii-ii-q047",
@@ -643,7 +643,7 @@
    "qmax": 56,
    "tratado": "A prudência",
    "palavras": 24156,
-   "versao": "c986cb393a"
+   "versao": "e12e886f5d"
   },
   {
    "id": "tomas-suma-ii-ii-q057",
@@ -661,7 +661,7 @@
    "qmax": 67,
    "tratado": "A justiça (1/5)",
    "palavras": 34146,
-   "versao": "89ee574a87"
+   "versao": "5abf082d64"
   },
   {
    "id": "tomas-suma-ii-ii-q068",
@@ -679,7 +679,7 @@
    "qmax": 82,
    "tratado": "A justiça (2/5)",
    "palavras": 31453,
-   "versao": "b470eb36ef"
+   "versao": "0f504347c0"
   },
   {
    "id": "tomas-suma-ii-ii-q083",
@@ -697,7 +697,7 @@
    "qmax": 93,
    "tratado": "A justiça (3/5)",
    "palavras": 35582,
-   "versao": "a2e96ba724"
+   "versao": "b4d02a8347"
   },
   {
    "id": "tomas-suma-ii-ii-q094",
@@ -715,7 +715,7 @@
    "qmax": 105,
    "tratado": "A justiça (4/5)",
    "palavras": 32809,
-   "versao": "23a32190ff"
+   "versao": "983a32cd52"
   },
   {
    "id": "tomas-suma-ii-ii-q106",
@@ -733,7 +733,7 @@
    "qmax": 122,
    "tratado": "A justiça (5/5)",
    "palavras": 34400,
-   "versao": "e3952fb4f1"
+   "versao": "d29832d49d"
   },
   {
    "id": "tomas-suma-ii-ii-q123",
@@ -751,7 +751,7 @@
    "qmax": 140,
    "tratado": "A fortaleza",
    "palavras": 33742,
-   "versao": "50f2d08b43"
+   "versao": "b78ddf347a"
   },
   {
    "id": "tomas-suma-ii-ii-q141",
@@ -769,7 +769,7 @@
    "qmax": 154,
    "tratado": "A temperança (1/2)",
    "palavras": 38045,
-   "versao": "561818f375"
+   "versao": "5a1d0ed622"
   },
   {
    "id": "tomas-suma-ii-ii-q155",
@@ -787,7 +787,7 @@
    "qmax": 170,
    "tratado": "A temperança (2/2)",
    "palavras": 36639,
-   "versao": "5b65909aca"
+   "versao": "588efd8e4d"
   },
   {
    "id": "tomas-suma-ii-ii-q171",
@@ -805,7 +805,7 @@
    "qmax": 178,
    "tratado": "A profecia e as graças carismáticas",
    "palavras": 22924,
-   "versao": "f61d7e8910"
+   "versao": "f91ec8356a"
   },
   {
    "id": "tomas-suma-ii-ii-q179",
@@ -823,7 +823,7 @@
    "qmax": 182,
    "tratado": "A vida ativa e a vida contemplativa",
    "palavras": 10690,
-   "versao": "c2293934a1"
+   "versao": "1eac422ea5"
   },
   {
    "id": "tomas-suma-ii-ii-q183",
@@ -841,7 +841,7 @@
    "qmax": 186,
    "tratado": "Os estados de vida (1/2)",
    "palavras": 22541,
-   "versao": "15efecfc4e"
+   "versao": "dc585578ae"
   },
   {
    "id": "tomas-suma-ii-ii-q187",
@@ -859,7 +859,7 @@
    "qmax": 189,
    "tratado": "Os estados de vida (2/2)",
    "palavras": 21428,
-   "versao": "14d74a31de"
+   "versao": "0745cf735c"
   },
   {
    "id": "tomas-suma-iii-q001",
@@ -877,7 +877,7 @@
    "qmax": 7,
    "tratado": "O mistério da Encarnação (1/3)",
    "palavras": 33057,
-   "versao": "60c0fb6731"
+   "versao": "36e7315501"
   },
   {
    "id": "tomas-suma-iii-q008",
@@ -895,7 +895,7 @@
    "qmax": 15,
    "tratado": "O mistério da Encarnação (2/3)",
    "palavras": 24350,
-   "versao": "9c20bb56e0"
+   "versao": "81e38cd842"
   },
   {
    "id": "tomas-suma-iii-q016",
@@ -913,7 +913,7 @@
    "qmax": 26,
    "tratado": "O mistério da Encarnação (3/3)",
    "palavras": 31137,
-   "versao": "5a7c162fd1"
+   "versao": "ac3956b9c7"
   },
   {
    "id": "tomas-suma-iii-q027",
@@ -931,7 +931,7 @@
    "qmax": 37,
    "tratado": "A vida de Cristo (1/3)",
    "palavras": 36929,
-   "versao": "a0e36fb695"
+   "versao": "7db14bf6d1"
   },
   {
    "id": "tomas-suma-iii-q038",
@@ -949,7 +949,7 @@
    "qmax": 47,
    "tratado": "A vida de Cristo (2/3)",
    "palavras": 37369,
-   "versao": "de330a7290"
+   "versao": "6e86f76720"
   },
   {
    "id": "tomas-suma-iii-q048",
@@ -967,7 +967,7 @@
    "qmax": 59,
    "tratado": "A vida de Cristo (3/3)",
    "palavras": 37531,
-   "versao": "31bbe825d4"
+   "versao": "ee01d5d4f1"
   },
   {
    "id": "tomas-suma-iii-q060",
@@ -985,7 +985,7 @@
    "qmax": 65,
    "tratado": "Os sacramentos em geral",
    "palavras": 21270,
-   "versao": "e5486591c5"
+   "versao": "82f46c66fd"
   },
   {
    "id": "tomas-suma-iii-q066",
@@ -1003,7 +1003,7 @@
    "qmax": 72,
    "tratado": "O batismo e a confirmação",
    "palavras": 33400,
-   "versao": "5f9e61a671"
+   "versao": "5bebada58b"
   },
   {
    "id": "tomas-suma-iii-q073",
@@ -1021,7 +1021,7 @@
    "qmax": 78,
    "tratado": "A Eucaristia (1/2)",
    "palavras": 28877,
-   "versao": "95e2d9edad"
+   "versao": "f19637d24c"
   },
   {
    "id": "tomas-suma-iii-q079",
@@ -1039,7 +1039,7 @@
    "qmax": 83,
    "tratado": "A Eucaristia (2/2)",
    "palavras": 29480,
-   "versao": "b235ac381d"
+   "versao": "ef6407124b"
   },
   {
    "id": "tomas-suma-iii-q084",
@@ -1057,7 +1057,7 @@
    "qmax": 90,
    "tratado": "A penitência",
    "palavras": 22993,
-   "versao": "be605574ff"
+   "versao": "d3114d2eda"
   },
   {
    "id": "tomas-scg-1-c001",
@@ -1078,7 +1078,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 26263,
-   "versao": "33bbcb5b04"
+   "versao": "9abb6eea8d"
   },
   {
    "id": "tomas-scg-1-c048",
@@ -1099,7 +1099,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 26313,
-   "versao": "511adc4a40"
+   "versao": "c9975ea0a8"
   },
   {
    "id": "tomas-scg-2-c001",
@@ -1120,7 +1120,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 37952,
-   "versao": "328b6a85ed"
+   "versao": "07d3ea77b0"
   },
   {
    "id": "tomas-scg-2-c060",
@@ -1141,7 +1141,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 38642,
-   "versao": "35521e6601"
+   "versao": "37a5f69800"
   },
   {
    "id": "tomas-scg-3-c001",
@@ -1162,7 +1162,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 37656,
-   "versao": "36db63fc30"
+   "versao": "a36ccbe4b0"
   },
   {
    "id": "tomas-scg-3-c060",
@@ -1183,7 +1183,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 37495,
-   "versao": "d333835ee3"
+   "versao": "16d469cde0"
   },
   {
    "id": "tomas-scg-3-c107",
@@ -1204,7 +1204,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 37378,
-   "versao": "c600facbb7"
+   "versao": "819da0ba98"
   },
   {
    "id": "tomas-scg-4-c001",
@@ -1225,7 +1225,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 26909,
-   "versao": "c5c07252c0"
+   "versao": "7119f05384"
   },
   {
    "id": "tomas-scg-4-c024",
@@ -1246,7 +1246,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 30280,
-   "versao": "c2818baf10"
+   "versao": "bf71efee90"
   },
   {
    "id": "tomas-scg-4-c056",
@@ -1267,7 +1267,7 @@
    "rotPartes": "Capítulos",
    "obraTitulo": "Suma contra os Gentios",
    "palavras": 25999,
-   "versao": "1c9853a031"
+   "versao": "1b8f5b11ad"
   },
   {
    "id": "tomas-de-ente",
@@ -1279,7 +1279,1540 @@
    "edicaoCurta": "Leonina",
    "rotPartes": "Capítulos",
    "palavras": 7318,
-   "versao": "390c821368"
+   "versao": "c98b4e33cd"
+  },
+  {
+   "id": "vulgata-gn",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Gênesis",
+   "tituloLa": "Liber Genesis",
+   "descricao": "Liber Genesis (Gênesis), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Gn",
+   "parsLa": "Liber Genesis",
+   "parsPt": "Gênesis",
+   "qmin": 1,
+   "qmax": 50,
+   "tratado": "Pentateuco",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 25768,
+   "versao": "4e9247cd7c"
+  },
+  {
+   "id": "vulgata-ex",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Êxodo",
+   "tituloLa": "Liber Exodus",
+   "descricao": "Liber Exodus (Êxodo), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ex",
+   "parsLa": "Liber Exodus",
+   "parsPt": "Êxodo",
+   "qmin": 1,
+   "qmax": 40,
+   "tratado": "Pentateuco",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 20513,
+   "versao": "785a2aaa12"
+  },
+  {
+   "id": "vulgata-lv",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Levítico",
+   "tituloLa": "Liber Leviticus",
+   "descricao": "Liber Leviticus (Levítico), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Lv",
+   "parsLa": "Liber Leviticus",
+   "parsPt": "Levítico",
+   "qmin": 1,
+   "qmax": 27,
+   "tratado": "Pentateuco",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 14247,
+   "versao": "e5fbb32eb0"
+  },
+  {
+   "id": "vulgata-nm",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Números",
+   "tituloLa": "Liber Numeri",
+   "descricao": "Liber Numeri (Números), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Nm",
+   "parsLa": "Liber Numeri",
+   "parsPt": "Números",
+   "qmin": 1,
+   "qmax": 36,
+   "tratado": "Pentateuco",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 19743,
+   "versao": "fd6d7af264"
+  },
+  {
+   "id": "vulgata-dt",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Deuteronômio",
+   "tituloLa": "Liber Deuteronomii",
+   "descricao": "Liber Deuteronomii (Deuteronômio), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Dt",
+   "parsLa": "Liber Deuteronomii",
+   "parsPt": "Deuteronômio",
+   "qmin": 1,
+   "qmax": 34,
+   "tratado": "Pentateuco",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 18695,
+   "versao": "577931286d"
+  },
+  {
+   "id": "vulgata-ios",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Josué",
+   "tituloLa": "Liber Iosue",
+   "descricao": "Liber Iosue (Josué), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ios",
+   "parsLa": "Liber Iosue",
+   "parsPt": "Josué",
+   "qmin": 1,
+   "qmax": 24,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 12355,
+   "versao": "8127aaaed2"
+  },
+  {
+   "id": "vulgata-idc",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Juízes",
+   "tituloLa": "Liber Iudicum",
+   "descricao": "Liber Iudicum (Juízes), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Idc",
+   "parsLa": "Liber Iudicum",
+   "parsPt": "Juízes",
+   "qmin": 1,
+   "qmax": 21,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 12551,
+   "versao": "31d89658dc"
+  },
+  {
+   "id": "vulgata-rt",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Rute",
+   "tituloLa": "Liber Ruth",
+   "descricao": "Liber Ruth (Rute), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Rt",
+   "parsLa": "Liber Ruth",
+   "parsPt": "Rute",
+   "qmin": 1,
+   "qmax": 4,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 1776,
+   "versao": "25b264c133"
+  },
+  {
+   "id": "vulgata-1sm",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Samuel",
+   "tituloLa": "Liber I Samuelis",
+   "descricao": "Liber I Samuelis (1 Samuel), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Sm",
+   "parsLa": "Liber I Samuelis",
+   "parsPt": "1 Samuel",
+   "qmin": 1,
+   "qmax": 31,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 18219,
+   "versao": "9b5f9d83e9"
+  },
+  {
+   "id": "vulgata-2sm",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Samuel",
+   "tituloLa": "Liber II Samuelis",
+   "descricao": "Liber II Samuelis (2 Samuel), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Sm",
+   "parsLa": "Liber II Samuelis",
+   "parsPt": "2 Samuel",
+   "qmin": 1,
+   "qmax": 24,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 14684,
+   "versao": "decdbf5947"
+  },
+  {
+   "id": "vulgata-1rg",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Reis",
+   "tituloLa": "Liber I Regum",
+   "descricao": "Liber I Regum (1 Reis), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Rg",
+   "parsLa": "Liber I Regum",
+   "parsPt": "1 Reis",
+   "qmin": 1,
+   "qmax": 22,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 17175,
+   "versao": "58688f546d"
+  },
+  {
+   "id": "vulgata-2rg",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Reis",
+   "tituloLa": "Liber II Regum",
+   "descricao": "Liber II Regum (2 Reis), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Rg",
+   "parsLa": "Liber II Regum",
+   "parsPt": "2 Reis",
+   "qmin": 1,
+   "qmax": 25,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 15920,
+   "versao": "f9a0b29f43"
+  },
+  {
+   "id": "vulgata-1par",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Crônicas",
+   "tituloLa": "Liber I Paralipomenon",
+   "descricao": "Liber I Paralipomenon (1 Crônicas), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Par",
+   "parsLa": "Liber I Paralipomenon",
+   "parsPt": "1 Crônicas",
+   "qmin": 1,
+   "qmax": 29,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 14491,
+   "versao": "b57b233d3c"
+  },
+  {
+   "id": "vulgata-2par",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Crônicas",
+   "tituloLa": "Liber II Paralipomenon",
+   "descricao": "Liber II Paralipomenon (2 Crônicas), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Par",
+   "parsLa": "Liber II Paralipomenon",
+   "parsPt": "2 Crônicas",
+   "qmin": 1,
+   "qmax": 36,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 18055,
+   "versao": "25a6ffb746"
+  },
+  {
+   "id": "vulgata-esd",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Esdras",
+   "tituloLa": "Liber Esdrae",
+   "descricao": "Liber Esdrae (Esdras), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Esd",
+   "parsLa": "Liber Esdrae",
+   "parsPt": "Esdras",
+   "qmin": 1,
+   "qmax": 10,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 5043,
+   "versao": "50c92993e2"
+  },
+  {
+   "id": "vulgata-ne",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Neemias",
+   "tituloLa": "Liber Nehemiae",
+   "descricao": "Liber Nehemiae (Neemias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ne",
+   "parsLa": "Liber Nehemiae",
+   "parsPt": "Neemias",
+   "qmin": 1,
+   "qmax": 13,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 7336,
+   "versao": "b9ff75310f"
+  },
+  {
+   "id": "vulgata-tb",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Tobias",
+   "tituloLa": "Liber Thobis",
+   "descricao": "Liber Thobis (Tobias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Tb",
+   "parsLa": "Liber Thobis",
+   "parsPt": "Tobias",
+   "qmin": 1,
+   "qmax": 14,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 7035,
+   "versao": "029738c0fc"
+  },
+  {
+   "id": "vulgata-idt",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Judite",
+   "tituloLa": "Liber Iudith",
+   "descricao": "Liber Iudith (Judite), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Idt",
+   "parsLa": "Liber Iudith",
+   "parsPt": "Judite",
+   "qmin": 1,
+   "qmax": 16,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 8282,
+   "versao": "24e27749ba"
+  },
+  {
+   "id": "vulgata-est",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Ester",
+   "tituloLa": "Liber Esther",
+   "descricao": "Liber Esther (Ester), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Est",
+   "parsLa": "Liber Esther",
+   "parsPt": "Ester",
+   "qmin": 1,
+   "qmax": 10,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 5973,
+   "versao": "8364708e0d"
+  },
+  {
+   "id": "vulgata-iob",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Jó",
+   "tituloLa": "Liber Iob",
+   "descricao": "Liber Iob (Jó), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Iob",
+   "parsLa": "Liber Iob",
+   "parsPt": "Jó",
+   "qmin": 1,
+   "qmax": 42,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 12398,
+   "versao": "f891bb5b1b"
+  },
+  {
+   "id": "vulgata-ps",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Salmos",
+   "tituloLa": "Liber Psalmorum",
+   "descricao": "Liber Psalmorum (Salmos), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ps",
+   "parsLa": "Liber Psalmorum",
+   "parsPt": "Salmos",
+   "qmin": 1,
+   "qmax": 150,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Salmos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 29962,
+   "versao": "5a216a45e0"
+  },
+  {
+   "id": "vulgata-prv",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Provérbios",
+   "tituloLa": "Liber Proverbiorum",
+   "descricao": "Liber Proverbiorum (Provérbios), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Prv",
+   "parsLa": "Liber Proverbiorum",
+   "parsPt": "Provérbios",
+   "qmin": 1,
+   "qmax": 31,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 9894,
+   "versao": "fc001a82f6"
+  },
+  {
+   "id": "vulgata-eccle",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Eclesiastes",
+   "tituloLa": "Liber Ecclesiastes",
+   "descricao": "Liber Ecclesiastes (Eclesiastes), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Eccle",
+   "parsLa": "Liber Ecclesiastes",
+   "parsPt": "Eclesiastes",
+   "qmin": 1,
+   "qmax": 12,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 3862,
+   "versao": "5c2d04d18c"
+  },
+  {
+   "id": "vulgata-ct",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Cântico dos Cânticos",
+   "tituloLa": "Canticum Canticorum",
+   "descricao": "Canticum Canticorum (Cântico dos Cânticos), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ct",
+   "parsLa": "Canticum Canticorum",
+   "parsPt": "Cântico dos Cânticos",
+   "qmin": 1,
+   "qmax": 8,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 1793,
+   "versao": "e46debf12f"
+  },
+  {
+   "id": "vulgata-sap",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Sabedoria",
+   "tituloLa": "Liber Sapientiae",
+   "descricao": "Liber Sapientiae (Sabedoria), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Sap",
+   "parsLa": "Liber Sapientiae",
+   "parsPt": "Sabedoria",
+   "qmin": 1,
+   "qmax": 19,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 7166,
+   "versao": "f1e3e2ea1d"
+  },
+  {
+   "id": "vulgata-sir",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Eclesiástico (Sirácida)",
+   "tituloLa": "Liber Ecclesiasticus",
+   "descricao": "Liber Ecclesiasticus (Eclesiástico (Sirácida)), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Sir",
+   "parsLa": "Liber Ecclesiasticus",
+   "parsPt": "Eclesiástico (Sirácida)",
+   "qmin": 0,
+   "qmax": 51,
+   "tratado": "Livros sapienciais",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 20404,
+   "versao": "a1d28e7a0e"
+  },
+  {
+   "id": "vulgata-is",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Isaías",
+   "tituloLa": "Liber Isaiae",
+   "descricao": "Liber Isaiae (Isaías), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Is",
+   "parsLa": "Liber Isaiae",
+   "parsPt": "Isaías",
+   "qmin": 1,
+   "qmax": 66,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 24308,
+   "versao": "6cdb1ef2b3"
+  },
+  {
+   "id": "vulgata-ier",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Jeremias",
+   "tituloLa": "Liber Ieremiae",
+   "descricao": "Liber Ieremiae (Jeremias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ier",
+   "parsLa": "Liber Ieremiae",
+   "parsPt": "Jeremias",
+   "qmin": 1,
+   "qmax": 52,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 29528,
+   "versao": "d45ab283e3"
+  },
+  {
+   "id": "vulgata-lam",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Lamentações",
+   "tituloLa": "Lamentationes",
+   "descricao": "Lamentationes (Lamentações), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Lam",
+   "parsLa": "Lamentationes",
+   "parsPt": "Lamentações",
+   "qmin": 1,
+   "qmax": 5,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 2395,
+   "versao": "b6b075bfd1"
+  },
+  {
+   "id": "vulgata-bar",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Baruc",
+   "tituloLa": "Liber Baruch",
+   "descricao": "Liber Baruch (Baruc), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Bar",
+   "parsLa": "Liber Baruch",
+   "parsPt": "Baruc",
+   "qmin": 1,
+   "qmax": 6,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 3556,
+   "versao": "bada627b88"
+  },
+  {
+   "id": "vulgata-ez",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Ezequiel",
+   "tituloLa": "Prophetia Ezechielis",
+   "descricao": "Prophetia Ezechielis (Ezequiel), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ez",
+   "parsLa": "Prophetia Ezechielis",
+   "parsPt": "Ezequiel",
+   "qmin": 1,
+   "qmax": 48,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 26788,
+   "versao": "4096be3a8f"
+  },
+  {
+   "id": "vulgata-dn",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Daniel",
+   "tituloLa": "Prophetia Danielis",
+   "descricao": "Prophetia Danielis (Daniel), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Dn",
+   "parsLa": "Prophetia Danielis",
+   "parsPt": "Daniel",
+   "qmin": 1,
+   "qmax": 14,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 10838,
+   "versao": "92bb953b83"
+  },
+  {
+   "id": "vulgata-os",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Oseias",
+   "tituloLa": "Prophetia Osee",
+   "descricao": "Prophetia Osee (Oseias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Os",
+   "parsLa": "Prophetia Osee",
+   "parsPt": "Oseias",
+   "qmin": 1,
+   "qmax": 14,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 3506,
+   "versao": "d1bf0b1a2f"
+  },
+  {
+   "id": "vulgata-ioel",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Joel",
+   "tituloLa": "Prophetia Ioel",
+   "descricao": "Prophetia Ioel (Joel), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ioel",
+   "parsLa": "Prophetia Ioel",
+   "parsPt": "Joel",
+   "qmin": 1,
+   "qmax": 4,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 1344,
+   "versao": "ab5929002c"
+  },
+  {
+   "id": "vulgata-am",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Amós",
+   "tituloLa": "Prophetia Amos",
+   "descricao": "Prophetia Amos (Amós), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Am",
+   "parsLa": "Prophetia Amos",
+   "parsPt": "Amós",
+   "qmin": 1,
+   "qmax": 9,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 2760,
+   "versao": "ba427f20be"
+  },
+  {
+   "id": "vulgata-abd",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Abdias",
+   "tituloLa": "Prophetia Abdiae",
+   "descricao": "Prophetia Abdiae (Abdias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Abd",
+   "parsLa": "Prophetia Abdiae",
+   "parsPt": "Abdias",
+   "qmin": 1,
+   "qmax": 1,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 419,
+   "versao": "41597c0587"
+  },
+  {
+   "id": "vulgata-ion",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Jonas",
+   "tituloLa": "Prophetia Ionae",
+   "descricao": "Prophetia Ionae (Jonas), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ion",
+   "parsLa": "Prophetia Ionae",
+   "parsPt": "Jonas",
+   "qmin": 1,
+   "qmax": 4,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 970,
+   "versao": "ab4442e415"
+  },
+  {
+   "id": "vulgata-mi",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Miqueias",
+   "tituloLa": "Prophetia Michaeae",
+   "descricao": "Prophetia Michaeae (Miqueias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Mi",
+   "parsLa": "Prophetia Michaeae",
+   "parsPt": "Miqueias",
+   "qmin": 1,
+   "qmax": 7,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 2051,
+   "versao": "7021661a39"
+  },
+  {
+   "id": "vulgata-na",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Naum",
+   "tituloLa": "Prophetia Nahum",
+   "descricao": "Prophetia Nahum (Naum), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Na",
+   "parsLa": "Prophetia Nahum",
+   "parsPt": "Naum",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 833,
+   "versao": "04a954a994"
+  },
+  {
+   "id": "vulgata-hab",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Habacuc",
+   "tituloLa": "Prophetia Habacuc",
+   "descricao": "Prophetia Habacuc (Habacuc), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Hab",
+   "parsLa": "Prophetia Habacuc",
+   "parsPt": "Habacuc",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 1000,
+   "versao": "a283136625"
+  },
+  {
+   "id": "vulgata-so",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Sofonias",
+   "tituloLa": "Prophetia Sophoniae",
+   "descricao": "Prophetia Sophoniae (Sofonias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "So",
+   "parsLa": "Prophetia Sophoniae",
+   "parsPt": "Sofonias",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 1055,
+   "versao": "2465ec22d8"
+  },
+  {
+   "id": "vulgata-agg",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Ageu",
+   "tituloLa": "Prophetia Aggaei",
+   "descricao": "Prophetia Aggaei (Ageu), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Agg",
+   "parsLa": "Prophetia Aggaei",
+   "parsPt": "Ageu",
+   "qmin": 1,
+   "qmax": 2,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 797,
+   "versao": "d1d8e59057"
+  },
+  {
+   "id": "vulgata-zac",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Zacarias",
+   "tituloLa": "Prophetia Zachariae",
+   "descricao": "Prophetia Zachariae (Zacarias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Zac",
+   "parsLa": "Prophetia Zachariae",
+   "parsPt": "Zacarias",
+   "qmin": 1,
+   "qmax": 14,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 4330,
+   "versao": "1385932a23"
+  },
+  {
+   "id": "vulgata-mal",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Malaquias",
+   "tituloLa": "Prophetia Malachiae",
+   "descricao": "Prophetia Malachiae (Malaquias), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Mal",
+   "parsLa": "Prophetia Malachiae",
+   "parsPt": "Malaquias",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Livros proféticos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 1216,
+   "versao": "eac891499a"
+  },
+  {
+   "id": "vulgata-1mac",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Macabeus",
+   "tituloLa": "Liber I Maccabaeorum",
+   "descricao": "Liber I Maccabaeorum (1 Macabeus), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Mac",
+   "parsLa": "Liber I Maccabaeorum",
+   "parsPt": "1 Macabeus",
+   "qmin": 1,
+   "qmax": 16,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 16577,
+   "versao": "5f5967c4a7"
+  },
+  {
+   "id": "vulgata-2mac",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Macabeus",
+   "tituloLa": "Liber II Maccabaeorum",
+   "descricao": "Liber II Maccabaeorum (2 Macabeus), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Mac",
+   "parsLa": "Liber II Maccabaeorum",
+   "parsPt": "2 Macabeus",
+   "qmin": 1,
+   "qmax": 15,
+   "tratado": "Livros históricos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Vetus Testamentum",
+   "palavras": 10935,
+   "versao": "aac598603d"
+  },
+  {
+   "id": "vulgata-mt",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Mateus",
+   "tituloLa": "Evangelium secundum Matthaeum",
+   "descricao": "Evangelium secundum Matthaeum (Mateus), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Mt",
+   "parsLa": "Evangelium secundum Matthaeum",
+   "parsPt": "Mateus",
+   "qmin": 1,
+   "qmax": 28,
+   "tratado": "Evangelhos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 16336,
+   "versao": "21916cdf8e"
+  },
+  {
+   "id": "vulgata-mc",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Marcos",
+   "tituloLa": "Evangelium secundum Marcum",
+   "descricao": "Evangelium secundum Marcum (Marcos), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Mc",
+   "parsLa": "Evangelium secundum Marcum",
+   "parsPt": "Marcos",
+   "qmin": 1,
+   "qmax": 16,
+   "tratado": "Evangelhos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 10073,
+   "versao": "06ef25422c"
+  },
+  {
+   "id": "vulgata-lc",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Lucas",
+   "tituloLa": "Evangelium secundum Lucam",
+   "descricao": "Evangelium secundum Lucam (Lucas), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Lc",
+   "parsLa": "Evangelium secundum Lucam",
+   "parsPt": "Lucas",
+   "qmin": 1,
+   "qmax": 24,
+   "tratado": "Evangelhos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 17829,
+   "versao": "3488ee68e9"
+  },
+  {
+   "id": "vulgata-io",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "João",
+   "tituloLa": "Evangelium secundum Ioannem",
+   "descricao": "Evangelium secundum Ioannem (João), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Io",
+   "parsLa": "Evangelium secundum Ioannem",
+   "parsPt": "João",
+   "qmin": 1,
+   "qmax": 21,
+   "tratado": "Evangelhos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 13905,
+   "versao": "f5936649cb"
+  },
+  {
+   "id": "vulgata-act",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Atos dos Apóstolos",
+   "tituloLa": "Actus Apostolorum",
+   "descricao": "Actus Apostolorum (Atos dos Apóstolos), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Act",
+   "parsLa": "Actus Apostolorum",
+   "parsPt": "Atos dos Apóstolos",
+   "qmin": 1,
+   "qmax": 28,
+   "tratado": "Atos dos Apóstolos",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 16558,
+   "versao": "094e8bddc8"
+  },
+  {
+   "id": "vulgata-rom",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Romanos",
+   "tituloLa": "Epistula ad Romanos",
+   "descricao": "Epistula ad Romanos (Romanos), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Rom",
+   "parsLa": "Epistula ad Romanos",
+   "parsPt": "Romanos",
+   "qmin": 1,
+   "qmax": 16,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 6465,
+   "versao": "2f9b08a728"
+  },
+  {
+   "id": "vulgata-1cor",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Coríntios",
+   "tituloLa": "Epistula I ad Corinthios",
+   "descricao": "Epistula I ad Corinthios (1 Coríntios), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Cor",
+   "parsLa": "Epistula I ad Corinthios",
+   "parsPt": "1 Coríntios",
+   "qmin": 1,
+   "qmax": 16,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 6382,
+   "versao": "aea0e711fa"
+  },
+  {
+   "id": "vulgata-2cor",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Coríntios",
+   "tituloLa": "Epistula II ad Corinthios",
+   "descricao": "Epistula II ad Corinthios (2 Coríntios), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Cor",
+   "parsLa": "Epistula II ad Corinthios",
+   "parsPt": "2 Coríntios",
+   "qmin": 1,
+   "qmax": 13,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 4269,
+   "versao": "54e4e4a506"
+  },
+  {
+   "id": "vulgata-gal",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Gálatas",
+   "tituloLa": "Epistula ad Galatas",
+   "descricao": "Epistula ad Galatas (Gálatas), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Gal",
+   "parsLa": "Epistula ad Galatas",
+   "parsPt": "Gálatas",
+   "qmin": 1,
+   "qmax": 6,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 2110,
+   "versao": "4dca231e3f"
+  },
+  {
+   "id": "vulgata-eph",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Efésios",
+   "tituloLa": "Epistula ad Ephesios",
+   "descricao": "Epistula ad Ephesios (Efésios), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Eph",
+   "parsLa": "Epistula ad Ephesios",
+   "parsPt": "Efésios",
+   "qmin": 1,
+   "qmax": 6,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 2103,
+   "versao": "c807976fb4"
+  },
+  {
+   "id": "vulgata-phil",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Filipenses",
+   "tituloLa": "Epistula ad Philippenses",
+   "descricao": "Epistula ad Philippenses (Filipenses), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Phil",
+   "parsLa": "Epistula ad Philippenses",
+   "parsPt": "Filipenses",
+   "qmin": 1,
+   "qmax": 4,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1550,
+   "versao": "d747f3d333"
+  },
+  {
+   "id": "vulgata-col",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Colossenses",
+   "tituloLa": "Epistula ad Colossenses",
+   "descricao": "Epistula ad Colossenses (Colossenses), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Col",
+   "parsLa": "Epistula ad Colossenses",
+   "parsPt": "Colossenses",
+   "qmin": 1,
+   "qmax": 4,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1435,
+   "versao": "37590a4084"
+  },
+  {
+   "id": "vulgata-1thes",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Tessalonicenses",
+   "tituloLa": "Epistula I ad Thessalonicenses",
+   "descricao": "Epistula I ad Thessalonicenses (1 Tessalonicenses), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Thes",
+   "parsLa": "Epistula I ad Thessalonicenses",
+   "parsPt": "1 Tessalonicenses",
+   "qmin": 1,
+   "qmax": 5,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1392,
+   "versao": "26b67e5f4d"
+  },
+  {
+   "id": "vulgata-2thes",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Tessalonicenses",
+   "tituloLa": "Epistula II ad Thessalonicenses",
+   "descricao": "Epistula II ad Thessalonicenses (2 Tessalonicenses), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Thes",
+   "parsLa": "Epistula II ad Thessalonicenses",
+   "parsPt": "2 Tessalonicenses",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 737,
+   "versao": "c6438f86f6"
+  },
+  {
+   "id": "vulgata-1tim",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Timóteo",
+   "tituloLa": "Epistula I ad Timotheum",
+   "descricao": "Epistula I ad Timotheum (1 Timóteo), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Tim",
+   "parsLa": "Epistula I ad Timotheum",
+   "parsPt": "1 Timóteo",
+   "qmin": 1,
+   "qmax": 6,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1573,
+   "versao": "02672851de"
+  },
+  {
+   "id": "vulgata-2tim",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Timóteo",
+   "tituloLa": "Epistula II ad Timotheum",
+   "descricao": "Epistula II ad Timotheum (2 Timóteo), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Tim",
+   "parsLa": "Epistula II ad Timotheum",
+   "parsPt": "2 Timóteo",
+   "qmin": 1,
+   "qmax": 4,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1158,
+   "versao": "4454b9265f"
+  },
+  {
+   "id": "vulgata-tit",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Tito",
+   "tituloLa": "Epistula ad Titum",
+   "descricao": "Epistula ad Titum (Tito), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Tit",
+   "parsLa": "Epistula ad Titum",
+   "parsPt": "Tito",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 651,
+   "versao": "e80fd7944e"
+  },
+  {
+   "id": "vulgata-phlm",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Filêmon",
+   "tituloLa": "Epistula ad Philemonem",
+   "descricao": "Epistula ad Philemonem (Filêmon), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Phlm",
+   "parsLa": "Epistula ad Philemonem",
+   "parsPt": "Filêmon",
+   "qmin": 1,
+   "qmax": 1,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 310,
+   "versao": "65971317cb"
+  },
+  {
+   "id": "vulgata-hebr",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Hebreus",
+   "tituloLa": "Epistula ad Hebraeos",
+   "descricao": "Epistula ad Hebraeos (Hebreus), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Hebr",
+   "parsLa": "Epistula ad Hebraeos",
+   "parsPt": "Hebreus",
+   "qmin": 1,
+   "qmax": 13,
+   "tratado": "Epístolas de São Paulo",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 4612,
+   "versao": "a34a220e76"
+  },
+  {
+   "id": "vulgata-iac",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Tiago",
+   "tituloLa": "Epistula Iacobi",
+   "descricao": "Epistula Iacobi (Tiago), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Iac",
+   "parsLa": "Epistula Iacobi",
+   "parsPt": "Tiago",
+   "qmin": 1,
+   "qmax": 5,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1629,
+   "versao": "2f6be342de"
+  },
+  {
+   "id": "vulgata-1pt",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 Pedro",
+   "tituloLa": "Epistula I Petri",
+   "descricao": "Epistula I Petri (1 Pedro), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Pt",
+   "parsLa": "Epistula I Petri",
+   "parsPt": "1 Pedro",
+   "qmin": 1,
+   "qmax": 5,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1632,
+   "versao": "6451dc8a55"
+  },
+  {
+   "id": "vulgata-2pt",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 Pedro",
+   "tituloLa": "Epistula II Petri",
+   "descricao": "Epistula II Petri (2 Pedro), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Pt",
+   "parsLa": "Epistula II Petri",
+   "parsPt": "2 Pedro",
+   "qmin": 1,
+   "qmax": 3,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1058,
+   "versao": "05450a35f6"
+  },
+  {
+   "id": "vulgata-1io",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "1 João",
+   "tituloLa": "Epistula I Ioannis",
+   "descricao": "Epistula I Ioannis (1 João), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "1 Io",
+   "parsLa": "Epistula I Ioannis",
+   "parsPt": "1 João",
+   "qmin": 1,
+   "qmax": 5,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 1859,
+   "versao": "89bb0dbf55"
+  },
+  {
+   "id": "vulgata-2io",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "2 João",
+   "tituloLa": "Epistula II Ioannis",
+   "descricao": "Epistula II Ioannis (2 João), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "2 Io",
+   "parsLa": "Epistula II Ioannis",
+   "parsPt": "2 João",
+   "qmin": 1,
+   "qmax": 1,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 219,
+   "versao": "ad4b13642e"
+  },
+  {
+   "id": "vulgata-3io",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "3 João",
+   "tituloLa": "Epistula III Ioannis",
+   "descricao": "Epistula III Ioannis (3 João), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "3 Io",
+   "parsLa": "Epistula III Ioannis",
+   "parsPt": "3 João",
+   "qmin": 1,
+   "qmax": 1,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 214,
+   "versao": "6dcc46f77f"
+  },
+  {
+   "id": "vulgata-iud",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Judas",
+   "tituloLa": "Epistula Iudae",
+   "descricao": "Epistula Iudae (Judas), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Iud",
+   "parsLa": "Epistula Iudae",
+   "parsPt": "Judas",
+   "qmin": 1,
+   "qmax": 1,
+   "tratado": "Epístolas católicas",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 431,
+   "versao": "0a2b257b06"
+  },
+  {
+   "id": "vulgata-ap",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Apocalipse",
+   "tituloLa": "Apocalypsis Ioannis",
+   "descricao": "Apocalypsis Ioannis (Apocalipse), na Nova Vulgata.",
+   "edicaoCurta": "Nova Vulgata",
+   "obra": "nova-vulgata",
+   "pars": "Ap",
+   "parsLa": "Apocalypsis Ioannis",
+   "parsPt": "Apocalipse",
+   "qmin": 1,
+   "qmax": 22,
+   "tratado": "Apocalipse",
+   "rotPartes": "Capítulos",
+   "obraTitulo": "Nova Vulgata",
+   "secao": "Novum Testamentum",
+   "palavras": 8389,
+   "versao": "9b2d6eb30c"
   }
  ],
  "obras": [
@@ -1324,6 +2857,29 @@
    ],
    "notaFinal": "Alguns capítulos não têm título latino na fonte digital (I 37, 52; II 5, 14, 29, 81 e outros); o texto está completo.",
    "palavras": 324887
+  },
+  {
+   "id": "nova-vulgata",
+   "autor": "Bíblia",
+   "autorLa": "Biblia Sacra",
+   "titulo": "Nova Vulgata",
+   "tituloLa": "Nova Vulgata",
+   "edicaoCurta": "editio typica altera, 1986",
+   "descricao": "Bibliorum Sacrorum nova vulgata editio: a revisão da Vulgata de São Jerônimo segundo os textos originais, pedida pelo Concílio Vaticano II, promulgada por João Paulo II (constituição apostólica Scripturarum thesaurus, 25 de abril de 1979) e publicada em segunda edição típica em 1986. É a edição latina oficial da Igreja Católica, usada nos livros litúrgicos. Texto completo dos 73 livros, como publicado em vatican.va.",
+   "unidade": [
+    "c.",
+    "cc."
+   ],
+   "divisao": "por livros",
+   "refExemplos": [
+    "Gn 1,1",
+    "Io 1,14",
+    "Ps 23",
+    "Rom 8,28"
+   ],
+   "agrupar": "secao",
+   "notaFinal": "Os livros seguem a ordem da página da Nova Vulgata em vatican.va. Siglas da Nova Vulgata (Io, Ps, Idc, 1 Rg…) ou abreviaturas em português (Jo, Sl, Jz, 1Rs…) funcionam nas referências.",
+   "palavras": 613425
   }
  ]
 }
